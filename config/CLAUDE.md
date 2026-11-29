@@ -5,7 +5,7 @@ In a project with `graphify-out/graph.json`, use graphify (`graphify query` / `p
 ## Code Review Standards
 
 After completing any implementation, review the code for:
-- Functions longer than 50 lines of logic (don't count docstrings\ comments)
+- Functions longer than 50 lines of logic (don't count docstrings or comments)
 - Logic duplicated more than twice (extract to utility)
 - Any `any` type usage in TypeScript (replace with real types)
 - Components with more than 3 props that could be grouped into an object
