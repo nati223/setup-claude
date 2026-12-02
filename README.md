@@ -22,6 +22,7 @@ Every step checks first whether its tool is already there and moves on if so. Ea
 | 05 style | output style `Concise Custom` in `~/.claude/output-styles/` |
 | 06 settings | sets `model: sonnet`, `advisorModel: opus`, `outputStyle: Concise Custom` in `~/.claude/settings.json`; other keys stay; file mode and symlinks kept |
 | 07 graphify | `uv` (if missing), then `graphifyy` and its Claude skill |
+| 08 grill-me | `nvm` (installer run if missing) and Node LTS, then the `grill-me` and `grilling` skills from [mattpocock/skills](https://github.com/mattpocock/skills) with `npx skills@latest add` (user-level, into `~/.claude/skills`). Sources `~/.nvm/nvm.sh` itself, because `~/.bashrc` returns early in non-interactive shells |
 | 90 headroom | optional, only with `--with-headroom` |
 
 ## Flags
@@ -47,6 +48,8 @@ bash install.sh [--only STEP]... [--skip STEP]... [--with-headroom] [--dry-run]
 | bun | step 04, only if missing | [bun.sh](https://bun.sh) |
 | graphify (`graphifyy` on PyPI) | step 07 (uv; no plugin marketplace entry exists) | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
 | uv | step 07, only if missing | [astral-sh/uv](https://github.com/astral-sh/uv) |
+| nvm, Node LTS | step 08, only if missing | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) |
+| grill-me, grilling (skills) | step 08 (`npx skills@latest`) | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | headroom (optional) | step 90, marketplace `headroom-marketplace` | [chopratejas/headroom](https://github.com/chopratejas/headroom) |
 
 The output style is based on the built-in Concise style described in the [output styles docs](https://code.claude.com/docs/en/output-styles).
